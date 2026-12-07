@@ -1,0 +1,8 @@
+
+# Local debugging and test files
+dynamic_analysis/.vscode/
+dynamic_analysis/pin.txt
+dynamic_analysis/program
+dynamic_analysis/source.c
+singly_linked_lists/0-main.c
+singly_linked_lists/a
