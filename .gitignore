@@ -6,3 +6,6 @@ dynamic_analysis/program
 dynamic_analysis/source.c
 singly_linked_lists/0-main.c
 singly_linked_lists/a
+
+singly_linked_lists/1-main.c
+singly_linked_lists/b
