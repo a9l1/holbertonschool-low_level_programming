@@ -26,3 +26,6 @@ doubly_linked_lists/a
 
 # AddressSanitizer debug files
 *.dSYM/
+
+doubly_linked_lists/1-main.c
+doubly_linked_lists/b
