@@ -78,3 +78,7 @@ hash_tables/c
 # Hash tables task 3 test files
 hash_tables/3-main.c
 hash_tables/d
+
+# Hash tables task 4 test files
+hash_tables/4-main.c
+hash_tables/e
