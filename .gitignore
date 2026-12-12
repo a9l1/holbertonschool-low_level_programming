@@ -54,3 +54,9 @@ doubly_linked_lists/i_empty
 # Doubly linked lists task 7 test files
 doubly_linked_lists/7-main.c
 doubly_linked_lists/j
+
+# Doubly linked lists - Task 8 tests
+doubly_linked_lists/8-extra-main.c
+doubly_linked_lists/8-main.c
+doubly_linked_lists/k
+doubly_linked_lists/k_extra
