@@ -60,3 +60,9 @@ doubly_linked_lists/8-extra-main.c
 doubly_linked_lists/8-main.c
 doubly_linked_lists/k
 doubly_linked_lists/k_extra
+
+# Hash tables task 0 test files
+hash_tables/0-main.c
+hash_tables/0-extra-main.c
+hash_tables/a
+hash_tables/a_extra
