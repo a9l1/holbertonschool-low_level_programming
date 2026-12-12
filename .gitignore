@@ -86,3 +86,8 @@ hash_tables/e
 # Hash tables task 5 test files
 hash_tables/5-main.c
 hash_tables/f
+
+# Hash tables task 6 test files
+hash_tables/6-main.c
+hash_tables/g
+hash_tables/g_asan
