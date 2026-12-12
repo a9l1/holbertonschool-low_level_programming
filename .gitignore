@@ -19,3 +19,10 @@ singly_linked_lists/d
 singly_linked_lists/4-main.c
 singly_linked_lists/e
 singly_linked_lists/e_asan
+
+# Doubly linked lists test files
+doubly_linked_lists/0-main.c
+doubly_linked_lists/a
+
+# AddressSanitizer debug files
+*.dSYM/
