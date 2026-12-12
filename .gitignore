@@ -44,3 +44,9 @@ doubly_linked_lists/e_asan
 # Doubly linked lists task 5 test files
 doubly_linked_lists/5-main.c
 doubly_linked_lists/h
+
+# Doubly linked lists - Task 6 tests
+doubly_linked_lists/6-empty-main.c
+doubly_linked_lists/6-main.c
+doubly_linked_lists/i
+doubly_linked_lists/i_empty
