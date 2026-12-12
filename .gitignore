@@ -50,3 +50,7 @@ doubly_linked_lists/6-empty-main.c
 doubly_linked_lists/6-main.c
 doubly_linked_lists/i
 doubly_linked_lists/i_empty
+
+# Doubly linked lists task 7 test files
+doubly_linked_lists/7-main.c
+doubly_linked_lists/j
