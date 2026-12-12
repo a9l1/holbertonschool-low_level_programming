@@ -40,3 +40,7 @@ doubly_linked_lists/d
 doubly_linked_lists/4-main.c
 doubly_linked_lists/e
 doubly_linked_lists/e_asan
+
+# Doubly linked lists task 5 test files
+doubly_linked_lists/5-main.c
+doubly_linked_lists/h
