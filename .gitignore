@@ -66,3 +66,7 @@ hash_tables/0-main.c
 hash_tables/0-extra-main.c
 hash_tables/a
 hash_tables/a_extra
+
+# Hash tables task 1 test files
+hash_tables/1-main.c
+hash_tables/b
