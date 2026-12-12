@@ -82,3 +82,7 @@ hash_tables/d
 # Hash tables task 4 test files
 hash_tables/4-main.c
 hash_tables/e
+
+# Hash tables task 5 test files
+hash_tables/5-main.c
+hash_tables/f
