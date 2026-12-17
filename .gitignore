@@ -137,3 +137,7 @@ file_io/test.txt
 file_io/1-main.c
 file_io/1-create_file
 file_io/hello
+
+# File I/O task 2 test files
+file_io/2-main.c
+file_io/2-append
