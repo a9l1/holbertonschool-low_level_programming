@@ -111,3 +111,7 @@ recursion/1-print_rev_recursion
 # Recursion task 2 test files
 recursion/2-main.c
 recursion/2-strlen_recursion
+
+# Recursion task 3 test files
+recursion/3-main.c
+recursion/3-factorial
