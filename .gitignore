@@ -119,3 +119,7 @@ recursion/3-factorial
 # Recursion task 4 test files
 recursion/4-main.c
 recursion/4-pow
+
+# Recursion task 5 test files
+recursion/5-main.c
+recursion/5-sqrt
