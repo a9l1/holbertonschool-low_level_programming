@@ -123,3 +123,7 @@ recursion/4-pow
 # Recursion task 5 test files
 recursion/5-main.c
 recursion/5-sqrt
+
+# Recursion task 6 test files
+recursion/6-main.c
+recursion/6-prime
