@@ -127,3 +127,8 @@ recursion/5-sqrt
 # Recursion task 6 test files
 recursion/6-main.c
 recursion/6-prime
+
+# File I/O task 0 test files
+file_io/0-main.c
+file_io/0-read_textfile
+file_io/test.txt
