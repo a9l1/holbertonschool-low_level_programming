@@ -103,3 +103,7 @@ secure_data_handling/main.c
 secure_data_handling/*.h
 secure_data_handling/*.o
 secure_data_handling/secure_store
+
+# Recursion task 1 test files
+recursion/1-main.c
+recursion/1-print_rev_recursion
