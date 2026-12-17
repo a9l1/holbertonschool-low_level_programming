@@ -107,3 +107,7 @@ secure_data_handling/secure_store
 # Recursion task 1 test files
 recursion/1-main.c
 recursion/1-print_rev_recursion
+
+# Recursion task 2 test files
+recursion/2-main.c
+recursion/2-strlen_recursion
