@@ -91,3 +91,8 @@ hash_tables/f
 hash_tables/6-main.c
 hash_tables/g
 hash_tables/g_asan
+
+# Recursion task 0 test files
+recursion/0-main.c
+recursion/_putchar.c
+recursion/0-puts_recursion
