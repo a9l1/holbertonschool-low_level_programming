@@ -96,3 +96,10 @@ hash_tables/g_asan
 recursion/0-main.c
 recursion/_putchar.c
 recursion/0-puts_recursion
+
+# Secure Data Handling Lab - starter and build files
+secure_data_handling/Makefile
+secure_data_handling/main.c
+secure_data_handling/*.h
+secure_data_handling/*.o
+secure_data_handling/secure_store
