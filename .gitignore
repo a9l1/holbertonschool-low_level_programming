@@ -132,3 +132,8 @@ recursion/6-prime
 file_io/0-main.c
 file_io/0-read_textfile
 file_io/test.txt
+
+# File I/O task 1 test files
+file_io/1-main.c
+file_io/1-create_file
+file_io/hello
